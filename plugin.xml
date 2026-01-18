@@ -1,0 +1,6 @@
+<library path="arm_stepper_controller">
+  <class
+    name="arm_stepper_controller/ArmStepperController"
+    type="arm_stepper_controller::ArmStepperController"
+    base_class_type="hardware_interface::SystemInterface"/>
+</library>
